@@ -1,47 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 130" width="100%" height="130">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 84" width="100%" height="84">
   <defs>
-    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#1e1e2e"/>
-      <stop offset="50%" stop-color="#313244"/>
-      <stop offset="100%" stop-color="#1e1e2e"/>
-    </linearGradient>
-    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#cba6f7" stop-opacity="0.25"/>
-      <stop offset="50%" stop-color="#f5c2e7" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="#89dceb" stop-opacity="0.25"/>
-    </linearGradient>
     <style>
-      .msg { font: 600 15px 'Consolas', 'Courier New', monospace; fill: #cdd6f4; letter-spacing: 1px; }
-      .sub { font: 500 12px 'Consolas', 'Courier New', monospace; fill: #a6adc8; }
+      .label { font: 500 13px 'Consolas', 'Courier New', monospace; fill: #8b949e; letter-spacing: 0.8px; }
       .paw1 { animation: fadePaw 3.6s infinite ease-in-out; }
       .paw2 { animation: fadePaw 3.6s infinite ease-in-out 0.9s; }
       .paw3 { animation: fadePaw 3.6s infinite ease-in-out 1.8s; }
       .paw4 { animation: fadePaw 3.6s infinite ease-in-out 2.7s; }
       @keyframes fadePaw {
-        0%, 100% { opacity: 0.15; }
+        0%, 100% { opacity: 0.12; }
         50% { opacity: 0.85; }
       }
     </style>
   </defs>
 
-  <path d="M 0 45 Q 300 5 600 42 T 1200 35 L 1200 130 L 0 130 Z" fill="url(#waveGrad2)"/>
-  <path d="M 0 60 Q 320 25 620 58 T 1200 50 L 1200 130 L 0 130 Z" fill="url(#waveGrad1)"/>
+  <line x1="20" y1="16" x2="880" y2="16" stroke="#30363d" stroke-width="1"/>
 
-  <!-- Animated Walking Paw Prints Trail -->
-  <g fill="#f5c2e7">
-    <circle cx="310" cy="88" r="4" class="paw1"/>
-    <circle cx="305" cy="81" r="2" class="paw1"/><circle cx="310" cy="79" r="2" class="paw1"/><circle cx="315" cy="81" r="2" class="paw1"/>
+  <!-- Left paw trail -->
+  <g fill="#cba6f7">
+    <circle cx="230" cy="48" r="3.5" class="paw1"/>
+    <circle cx="225" cy="42" r="1.7" class="paw1"/><circle cx="230" cy="40" r="1.7" class="paw1"/><circle cx="235" cy="42" r="1.7" class="paw1"/>
 
-    <circle cx="350" cy="96" r="4" class="paw2"/>
-    <circle cx="345" cy="89" r="2" class="paw2"/><circle cx="350" cy="87" r="2" class="paw2"/><circle cx="355" cy="89" r="2" class="paw2"/>
-
-    <circle cx="850" cy="94" r="4" class="paw3"/>
-    <circle cx="845" cy="87" r="2" class="paw3"/><circle cx="850" cy="85" r="2" class="paw3"/><circle cx="855" cy="87" r="2" class="paw3"/>
-
-    <circle cx="890" cy="86" r="4" class="paw4"/>
-    <circle cx="885" cy="79" r="2" class="paw4"/><circle cx="890" cy="77" r="2" class="paw4"/><circle cx="895" cy="79" r="2" class="paw4"/>
+    <circle cx="268" cy="54" r="3.5" class="paw2"/>
+    <circle cx="263" cy="48" r="1.7" class="paw2"/><circle cx="268" cy="46" r="1.7" class="paw2"/><circle cx="273" cy="48" r="1.7" class="paw2"/>
   </g>
 
-  <text x="600" y="88" text-anchor="middle" class="msg">(=^･ω･^=)  Have a purr-fect day!</text>
-  <text x="600" y="112" text-anchor="middle" class="sub">Zemake • Crafted in the dark with coffee &amp; cats</text>
+  <text x="450" y="52" text-anchor="middle" class="label">Zemake  •  t.me/zemake</text>
+
+  <!-- Right paw trail -->
+  <g fill="#f5c2e7">
+    <circle cx="632" cy="54" r="3.5" class="paw3"/>
+    <circle cx="627" cy="48" r="1.7" class="paw3"/><circle cx="632" cy="46" r="1.7" class="paw3"/><circle cx="637" cy="48" r="1.7" class="paw3"/>
+
+    <circle cx="670" cy="48" r="3.5" class="paw4"/>
+    <circle cx="665" cy="42" r="1.7" class="paw4"/><circle cx="670" cy="40" r="1.7" class="paw4"/><circle cx="675" cy="42" r="1.7" class="paw4"/>
+  </g>
 </svg>
